@@ -1,0 +1,8 @@
+"Study","D1: Confounding","D2: Measurement of the exposure","D3: Selection of participants","D4: Post-exposure interventions","D5: Missing data","D6: Measurement of the outcome","D7: Selection of the reported result","Overall","Weight"
+"Study 1","Low","Low","Low","Low","Low","Low","Low","Low",11
+"Study 2","Some concerns","Low","Low","Low","Some concerns","Low","Low","Some concerns",10.5
+"Study 3","Low","Low","Some concerns","Low","Low","Some concerns","Low","Some concerns",12
+"Study 4","Low","Some concerns","Low","Low","Low","Low","Some concerns","Some concerns",9
+"Study 5","Very high","High","High","High","Very high","High","High","Very high",5.5
+"Study 6","High","Low","Low","Some concerns","Low","Low","Low","High",14
+"Study 7","Low","Low","Low","Low","Low","Low","Low","Low",13.5

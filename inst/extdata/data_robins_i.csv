@@ -1,0 +1,8 @@
+"Study","D1: Confounding","D2: Classification of interventions","D3: Selection of participants","D4: Deviations from intended interventions","D5: Missing data","D6: Measurement of outcomes","D7: Selection of reported results","Overall","Weight"
+"Study 1","Low","Low","Low","Low","Low","Low","Low","Low",12.4
+"Study 2","Moderate","Low","Low","Low","Moderate","Low","Low","Moderate",10.8
+"Study 3","Low","Low","Moderate","Low","Low","Moderate","Low","Moderate",11.2
+"Study 4","Low","Moderate","Low","Low","Low","Low","Moderate","Moderate",9.5
+"Study 5","Critical","Serious","Serious","Serious","Critical","Serious","Serious","Critical",6.1
+"Study 6","Serious","Low","Low","Moderate","Low","Low","Low","Serious",13.3
+"Study 7","Low","Low","Low","Low","Low","Low","Low","Low",14.1

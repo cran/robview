@@ -1,0 +1,7 @@
+"Study","D1: Patient selection","D2: Index test","D3: Reference standard","D4: Flow and timing","A1: Patient selection","A2: Index test","A3: Reference standard","Overall"
+"Study 1","Low","Low","Low","Low","Low","Low","Low","Low"
+"Study 2","Low","Unclear","Low","Low","Low","Unclear","Low","Unclear"
+"Study 3","High","Low","Low","Unclear","High","Low","Low","High"
+"Study 4","Low","Low","Unclear","Low","Low","Low","Unclear","Unclear"
+"Study 5","Unclear","High","High","High","Unclear","High","Unclear","High"
+"Study 6","Low","Low","Low","Unclear","Low","Low","Low","Unclear"

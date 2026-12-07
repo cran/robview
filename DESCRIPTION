@@ -1,0 +1,55 @@
+Package: robview
+Title: Comprehensive Visualization of Risk-of-Bias Assessments
+Version: 0.1.0
+Authors@R: 
+    person("Mohammad T.", "Abuawwad", email = "abuawwadmhmd@gmail.com",
+           role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2703-0942",
+                       institution = "Data Science Department, Princess Sumaya University of Technology (PSUT)"))
+Description: Produces publication-quality risk-of-bias visualization figures
+    for a comprehensive range of assessment tools used in systematic reviews
+    and evidence synthesis. Supported tools include the revised Cochrane
+    Risk-of-Bias tool for randomized trials (RoB 2), Risk Of Bias In
+    Non-randomized Studies of Interventions (ROBINS-I) and of Exposures
+    (ROBINS-E), Quality Assessment of Diagnostic Accuracy Studies (QUADAS-2)
+    and its comparative extension (QUADAS-C), Quality In Prognosis Studies
+    (QUIPS), Risk Of Bias In Systematic reviews (ROBIS), Prediction model
+    Risk Of Bias ASsessment Tool (PROBAST), the Newcastle-Ottawa Scale (NOS;
+    cohort, case-control, and cross-sectional variants), and Grading of
+    Recommendations, Assessment, Development and Evaluation (GRADE), plus a
+    flexible generic template. The package provides traffic-light plots,
+    weighted summary bar charts, Newcastle-Ottawa star plots, paired
+    forest-plus-risk-of-bias plots, interactive ('plotly') versions of the
+    figures, 'Word' and PDF report export, and a 'shiny' application for
+    point-and-click use. It builds on the design of the
+    'robvis' package (McGuinness and Higgins, 2021 <doi:10.1002/jrsm.1411>),
+    fixing a number of its reported issues (including truncation beyond
+    eight domains and colour-aesthetic mismatch errors), and adds support for
+    single-study inputs, the 'Serious' judgement level, and the November 2024
+    revision of the ROBINS-I domain order.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Depends: R (>= 4.1.0)
+Imports: ggplot2 (>= 3.4.0), dplyr (>= 1.1.0), tidyr (>= 1.3.0),
+        patchwork (>= 1.2.0), cli (>= 3.6.0), stats, tools, utils
+Suggests: plotly (>= 4.10.0), officer (>= 0.6.0), flextable (>= 0.9.0),
+        rmarkdown (>= 2.25), knitr (>= 1.45), testthat (>= 3.0.0),
+        covr, withr, shiny (>= 1.8.0), bslib (>= 0.7.0), DT (>= 0.33),
+        shinycssloaders (>= 1.0.0), readxl (>= 1.4.0), svglite,
+        writexl, openxlsx
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+URL: https://github.com/abuawwadmhmd-art/robview,
+        https://abuawwadmhmd-art.github.io/robview/
+BugReports: https://github.com/abuawwadmhmd-art/robview/issues
+Config/roxygen2/version: 8.0.0
+NeedsCompilation: no
+Packaged: 2026-11-14 13:44:27 UTC; abuaw
+Author: Mohammad T. Abuawwad [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-2703-0942>, institution: Data Science
+    Department, Princess Sumaya University of Technology (PSUT))
+Maintainer: Mohammad T. Abuawwad <abuawwadmhmd@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-07 18:50:10 UTC
